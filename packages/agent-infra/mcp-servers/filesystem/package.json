@@ -20,12 +20,12 @@
     "watch": "rslib build --watch"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.10.0"
+    "@modelcontextprotocol/sdk": "^1.29.0"
   },
   "devDependencies": {
-    "diff": "^5.1.0",
+    "diff": "^9.0.0",
     "glob": "^10.3.10",
-    "minimatch": "^10.0.1",
+    "minimatch": "^10.2.3",
     "zod-to-json-schema": "^3.23.5",
     "zod": "^3.23.8",
     "tsx": "^4.19.3",
