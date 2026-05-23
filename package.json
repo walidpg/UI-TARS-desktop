@@ -24,7 +24,7 @@
     "patchedDependencies": {}
   },
   "devDependencies": {
-    "turbo": "^2.4.4",
+    "turbo": "^2.9.14",
     "@changesets/cli": "^2.27.11",
     "@commitlint/cli": "^19.6.1",
     "@commitlint/config-conventional": "^19.6.0",
