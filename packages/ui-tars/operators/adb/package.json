@@ -45,7 +45,7 @@
     "@common/configs": "workspace:*",
     "@rslib/core": "^0.5.4",
     "typescript": "^5.7.2",
-    "vitest": "^3.0.2",
+    "vitest": "^3.2.6",
     "@types/big.js": "^6.2.2",
     "@types/inquirer": "9.0.7"
   }
