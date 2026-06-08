@@ -44,7 +44,7 @@
     "cross-fetch": "4.1.0",
     "@rslib/core": "0.5.3",
     "tsx": "^4.19.3",
-    "vitest": "^3.0.7",
+    "vitest": "^3.2.6",
     "@types/diff": "^5.0.9",
     "@types/minimatch": "^5.1.2",
     "@types/node": "^22",
